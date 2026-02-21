@@ -1,0 +1,2 @@
+experiment_name,hypothesis,target_segment,intervention,primary_metric,secondary_metric,sample_or_window,impact(1-10),confidence(1-10),ease(1-10),ice_score,owner_role,status,decision_date,notes
+,,,,,,,,,,,,,,
